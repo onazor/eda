@@ -35,24 +35,24 @@ Color Game Statistics/color_game.md
 
 ### Food Intake
 
-Analyzes food intake logs starting from April 2026. The notebook cleans meal categories, dates, dish names, and rice intake values, then studies meal frequency, daily and weekly rice consumption, category patterns, and approximate food themes such as pork, fish/seafood, fruit, vegetables, fried/fast food, sweet drinks, and coffee/caffeine.
+Analyzes 2026 food intake logs. The notebook cleans meal categories, dates, dish names, and rice intake values, then studies meal frequency, daily and weekly rice consumption, category patterns, and approximate food themes such as pork, fish/seafood, fruit, vegetables, fried/fast food, sweet drinks, and coffee/caffeine.
 
 Main files:
 
 ```text
-Food/foods.csv
-Food/foods_eda.ipynb
+Food/2026_food/eda.ipynb
 ```
 
 ### Personal Expenses
 
-Explores personal spending data across 2024 and 2025. The notebooks summarize expenses, identify category-level spending patterns, analyze time-series behavior, and highlight expense categories that may be useful for budgeting decisions.
+Explores personal spending and earnings data from 2024 through 2026. The notebooks summarize expenses, identify category-level spending patterns, compare periods, analyze time-series behavior, and highlight categories that may be useful for budgeting decisions.
 
 Main files:
 
 ```text
 Personal Expenses/2024_expenses/eda_expenses.ipynb
 Personal Expenses/2025_expenses/expenses_EDA.ipynb
+Personal Expenses/2026_expenses/eda.ipynb
 ```
 
 ## Repository Structure
@@ -110,7 +110,8 @@ Then open any `.ipynb` file from the project folders.
 
 ## Notes
 
-- CSV files are included where they are needed for the notebooks.
+- Source CSV files are not stored in this repository. CSV inputs are ignored by Git and some notebooks use local absolute paths or local `data/` folders.
+- Existing notebooks may need their CSV paths updated to match the location of the local source data.
 - Some notebooks contain saved outputs and rendered charts, so file sizes may be larger than plain source notebooks.
 - Food theme tagging is approximate because it is based on keywords in dish names, not complete ingredient or nutrition information.
 - Analysis results may change when the underlying CSV files are updated.
